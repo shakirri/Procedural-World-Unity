@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 266488761872999468882096f8b3a442, type: 3}
+  m_Name: TerrainTexturer
+  m_EditorClassIdentifier: 
+  layers:
+  - terrainLayer: {fileID: 8574412962073106934, guid: b0d4e140aba640046bf4af777bc078ca, type: 2}
+    minHeight: 0
+    maxHeight: 0.2
+    maxSlope: 15
+    blendRange: 0.03
+    weight: 0.44
+  - terrainLayer: {fileID: 8574412962073106934, guid: 27d3e4837fe3556408aada2cbff605e3, type: 2}
+    minHeight: 0.12
+    maxHeight: 0.65
+    maxSlope: 45
+    blendRange: 0.103
+    weight: 0.61
+  - terrainLayer: {fileID: 8574412962073106934, guid: b8de45ad8ef052f4a8bbe78192189f69, type: 2}
+    minHeight: 0.55
+    maxHeight: 0.9
+    maxSlope: 90
+    blendRange: 0.044
+    weight: 0.91
+  - terrainLayer: {fileID: 8574412962073106934, guid: a3371eb5a7396cf40962597e2755a663, type: 2}
+    minHeight: 0.85
+    maxHeight: 1
+    maxSlope: 40
+    blendRange: 0.052
+    weight: 0.6
